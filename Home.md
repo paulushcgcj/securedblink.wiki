@@ -1,6 +1,4 @@
-# securedblink Wiki
-
-securedblink is a local MCP server that sits between an agent and your databases. Reads run immediately. Every write is previewed, bound to a single-use confirmation token, and executed only after you approve it. Credentials live in your OS credential manager, never in chat history, logs, or tool responses.
+Secure DB Link is a local MCP server that sits between an agent and your databases. Reads run immediately. Every write is previewed, bound to a single-use confirmation token, and executed only after you approve it. Credentials live in your OS credential manager, never in chat history, logs, or tool responses.
 
 ## Start here
 
