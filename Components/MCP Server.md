@@ -58,7 +58,7 @@ The badge in the preview reflects severity: `DATA MODIFICATION`, `DESTRUCTIVE --
 
 ## Dependencies
 
-**Depends on:** [Connection Manager](Connection-Manager), [SQL Classifier](SQL-Classifier), [Vault Store](Vault-Store), [Config Parsers](Config-Parsers), [Path Guard](Path-Guard), [Credential Redaction](Credential-Redaction), [Logging](Logging), [Update Check](Update-Check); external: `mcp.server.fastmcp.FastMCP`, `sqlalchemy`.
+**Depends on:** [Connection Manager](Connection-Manager), [SQL Classifier](SQL-Classifier), [Vault Store](Vault-Store), [Connection Resolver](Connection-Resolver), [Config Parsers](Config-Parsers), [Path Guard](Path-Guard), [Credential Redaction](Credential-Redaction), [Logging](Logging), [Update Check](Update-Check); external: `mcp.server.fastmcp.FastMCP`, `sqlalchemy`.
 
 **Depended on by:** the installed `securedblink` console script; MCP clients launch this module as a subprocess.
 
