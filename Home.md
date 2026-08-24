@@ -18,6 +18,10 @@ Secure DB Link is a local MCP server that sits between an agent and your databas
 - [Logging](Logging) — stderr-only structlog setup.
 - [Update Check](Update-Check) — cached release awareness and explicit upgrades.
 
+## For agents: OKF knowledge bundle
+
+A machine-readable copy of this documentation lives in this wiki under `knowledge/` as an Open Knowledge Format bundle: twelve typed concepts split into `knowledge/components/` and `knowledge/guides/`, an entry index at `knowledge/index.md`, per-directory indexes, and an update history at [log](log). Human pages and bundle concepts cover the same modules; agents reading this repository as text should prefer the bundle.
+
 ## How to contribute
 
 Documentation follows the Alliance wiki conventions: one component page per module under `Components/`, standard Markdown links only, and examples taken from the real source. Propose changes through pull requests on the [main repository](https://github.com/paulushcgcj/securedblink); see [CONTRIBUTING.md](https://github.com/paulushcgcj/securedblink/blob/main/CONTRIBUTING.md). Architectural decisions belong in Decisions pages using the decision-record format.

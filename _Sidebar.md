@@ -15,3 +15,9 @@
 - [Credential Redaction](Credential-Redaction)
 - [Logging](Logging)
 - [Update Check](Update-Check)
+
+## Agent bundle (OKF)
+
+- [Bundle Update Log](log)
+
+Machine-readable concepts live under `knowledge/` in this wiki (`components/`, `guides/`, root `index.md`).
