@@ -50,7 +50,7 @@ The badge in the preview reflects severity: `DATA MODIFICATION`, `DESTRUCTIVE --
 
 ## Internal structure
 
-- Module-level singletons: `_db = ConnectionManager()`, `_vault = get_vault_store()`, `_resolver = get_resolver()`.
+- Module-level singletons: `_db = ConnectionManager()`, `_vault = get_vault_store()`, `_resolver = get_resolver()` (see [Connection Resolver](Connection-Resolver)).
 - Startup calls `verify_secure_backend()`; an `InsecureKeyringError` logs a warning but does not stop the server — vault tools fail later if called.
 - `_fmt_table` renders result rows as Markdown, escaping pipes and newlines; NULL renders as the literal string.
 - `_notify_update` prints a non-blocking update notice before CLI subcommands (skipped for `update` itself).
