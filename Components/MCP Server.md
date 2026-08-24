@@ -94,4 +94,4 @@ Pages referencing this module: [Getting Started](Getting-Started), [Register Exa
 
 ## See also
 
-[Connection Manager](Connection-Manager) · [SQL Classifier](SQL-Classifier) · [Vault Store](Vault-Store)
+[Connection Manager](Connection-Manager) · [SQL Classifier](SQL-Classifier) · [Vault Store](Vault-Store) · [Connection Resolver](Connection-Resolver)
